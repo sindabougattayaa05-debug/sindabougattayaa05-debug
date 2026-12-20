@@ -1,43 +1,16 @@
-# 👩‍💻 Sinda Bougattaya
+# Java Exercises - ISET DSI
 
-### Étudiante en 2ème année Licence en Technologies de l'Informatique – DSI
+Collection of Java exercises organized by topic, including basic exercises and second-year POO practice discussed in our sessions.
 
-Bienvenue sur mon profil GitHub !
+## Folders
+- `01-Basics`: digit count, sum of squares, power, factorial
+- `02-Methods`: Armstrong numbers, function sum, prime numbers
+- `03-Collections`: LinkedList, Stack (Pile), Queue (File)
+- `04-POO-Stock-Boutique`: abstract classes, inheritance, interfaces, Comparable, equals, ArrayList
+- `05-POO-Cle-USB`: abstract classes, inheritance, polymorphism, arrays, instanceof, interfaces
 
-Je suis étudiante en deuxième année de Licence en Développement des Systèmes d'Information (DSI) à l'ISET de Tozeur. Je m'intéresse au développement web, à la programmation et à la conception de bases de données.
+## Import into Eclipse
+Each numbered folder can be imported as a separate Java project, or its `.java` files can be copied into a new Java project. For these two POO folders, the classes are in the default package; keep each public class in a file with the same name.
 
-## 🎓 Formation
-
-- Licence Nationale en Technologies de l'Informatique – spécialité DSI
-- ISET Tozeur
-- Année universitaire : 2026–2027
-
-## 🛠️ Compétences techniques
-
-- **Développement Web :** HTML, CSS, JavaScript, PHP
-- **Programmation :** Java, Python
-- **Backend :** Node.js
-- **Bases de données :** SQL, MySQL
-- **Outils :** Git, GitHub, VS Code, Eclipse
-
-## 🚀 Projets
-
-### JOBIFY – Student Micro-Job Marketplace
-Projet collaboratif de développement d'une plateforme de mise en relation entre clients et freelances.
-
-- Frontend : Angular
-- Backend : Node.js, Express
-- Base de données : MySQL
-- Fonctionnalités : gestion des offres, candidatures, utilisateurs et favoris.
-
-🔗 [Voir le projet sur GitHub](https://github.com/sindabougattayaa05-debug/Project-Allocation-Matrix-Portfolio)
-
-## 🎯 Objectif professionnel
-
-Je souhaite développer mes compétences techniques à travers des projets pratiques et un stage de perfectionnement en entreprise.
-
-Je suis motivée, sérieuse, organisée et désireuse d'apprendre de nouvelles technologies.
-
-## 📫 Contact
-
-- GitHub : [sindabougattayaa05-debug](https://github.com/sindabougattayaa05-debug)
+## Important
+The POO files are organized implementations based on the exercises and requirements discussed (including the shop-stock and USB-key exercises). Compare them with the exact statement from your teacher before submitting. The separate `maison` exercise is not included yet because the complete source/interface definitions were not all available in the conversation.
